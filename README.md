@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/srujanvasistha/leetcode/tree/master/0001-two-sum) |
+| [0066-plus-one](https://github.com/srujanvasistha/leetcode/tree/master/0066-plus-one) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/srujanvasistha/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Hash Table
 |  |
@@ -18,4 +19,8 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/srujanvasistha/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/srujanvasistha/leetcode/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
